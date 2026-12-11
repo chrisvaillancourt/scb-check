@@ -12,6 +12,12 @@ All notable user-facing changes to `scb-check` are documented here.
 - Added `--fail-on-ast-grep-error`, which exits `2` instead of reporting
   results when ast-grep fails.
 
+### Changed
+
+- The `ast-grep-cli` executable installed with `scb-check` now runs before any
+  `sg` on `PATH`, so ast-grep findings use the pinned ast-grep version on every
+  machine. `ast-grep` and then `sg` on `PATH` remain fallbacks.
+
 ## [0.2.0] - 2026-05-19
 
 This release summarizes changes since `v0.1.0`.
